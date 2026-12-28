@@ -8,6 +8,15 @@ and version numbers follow [Semantic Versioning](https://semver.org/spec/v2.0.0.
 Historical entries were backfilled from tagged diffs and GitHub release notes.
 Dates follow GitHub release publication in the `America/Sao_Paulo` timezone.
 
+## [1.10.7] - 2026-12-28
+
+### Changed
+
+- Update the contributor skill to follow Fast Forward Changelog 0.7.x releases
+  starting at 0.7.1.
+
+  ([#57](https://github.com/php-fast-forward/container/pull/57))
+
 ## [1.10.6] - 2026-11-11
 
 ### Changed
@@ -244,6 +253,7 @@ Dates follow GitHub release publication in the `America/Sao_Paulo` timezone.
 - Configuration-backed composition and PHP-DI autowiring through `container()` and the original invokable `Factory\ContainerFactory`.
 - Unit tests, Composer autoloading and the MIT license.
 
+[1.10.7]: https://github.com/php-fast-forward/container/compare/v1.10.1...v1.10.7
 [1.10.6]: https://github.com/php-fast-forward/container/compare/v1.10.1...v1.10.6
 [1.10.5]: https://github.com/php-fast-forward/container/compare/v1.10.1...v1.10.5
 [1.10.4]: https://github.com/php-fast-forward/container/compare/v1.10.1...v1.10.4
